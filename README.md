@@ -12,11 +12,31 @@
 
 <p align="center">
   <a href="https://audio-editing-challenge.github.io/"><img src="https://img.shields.io/badge/Challenge-Website-2563EB?style=flat-square" alt="Challenge website"></a>
-  <a href="https://docs.google.com/forms/d/e/1FAIpQLSe3aLZSnqrpCq5Kg2Kw09Xvy0QpGZzraC9tzeGp-G6fob1q4g/viewform"><img src="https://img.shields.io/badge/Team%20Registration-Open-16A34A?style=flat-square" alt="Team registration form"></a>
+  <a href="https://audio-editing-challenge.github.io/leaderboard/#final-results"><img src="https://img.shields.io/badge/Challenge-Final%20Results-16A34A?style=flat-square" alt="Challenge final results"></a>
   <a href="https://huggingface.co/datasets/BoJack/MMAE"><img src="https://img.shields.io/badge/%F0%9F%A4%97-MMAE%20Dataset-FFD21E?style=flat-square" alt="MMAE dataset on Hugging Face"></a>
   <a href="https://github.com/ddlBoJack/MMAE"><img src="https://img.shields.io/badge/MMAE-Code-181717?style=flat-square&logo=github" alt="MMAE code"></a>
   <a href="https://arxiv.org/abs/2606.07229"><img src="https://img.shields.io/badge/arXiv-2606.07229-B31B1B?style=flat-square&logo=arxiv" alt="MMAE paper on arXiv"></a>
 </p>
+
+## Final Results
+
+### Track 1 · Single Model
+
+| Rank | Team | EMR | IFR | CR |
+| --- | --- | ---: | ---: | ---: |
+| 1 | ControlAudio | 21.67% | 62.96% | 88.09% |
+| 2 | Muguet | 21.13% | 63.15% | 86.48% |
+| 3 | Perch AI | 19.13% | 59.85% | 79.42% |
+
+### Track 2 · Agent
+
+| Rank | Team | EMR | IFR | CR |
+| --- | --- | ---: | ---: | ---: |
+| 1 | kanyewest | 31.40% | 73.25% | 91.67% |
+| 2 | Perch AI | 30.00% | 69.78% | 92.30% |
+| 3 | CueGrain | 26.73% | 68.83% | 90.84% |
+
+[Official leaderboard and evaluation metrics](https://audio-editing-challenge.github.io/leaderboard/#final-results)
 
 ## About the Challenge
 
