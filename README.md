@@ -24,7 +24,7 @@
 
 | Rank | Team | EMR | IFR | CR |
 | --- | --- | ---: | ---: | ---: |
-| 1 | ControlAudio | 21.67% | 62.96% | 88.09% |
+| 1 | ControlAudio (MiLM Plus, Xiaomi Inc.) | 21.67% | 62.96% | 88.09% |
 | 2 | Muguet | 21.13% | 63.15% | 86.48% |
 | 3 | Perch AI | 19.13% | 59.85% | 79.42% |
 
